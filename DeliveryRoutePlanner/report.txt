@@ -1,0 +1,11 @@
+============= ROUTE REPORT =============
+From: Kothrud
+To: Alandi
+Date: 2025-04-20 17:37:25
+---------------------------------------
+Route Details:
+Kothrud → Swargate → Pune Station → Alandi
+---------------------------------------
+Total Distance: 33 km
+Estimated Travel Time: 49 mins
+=======================================
